@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|z:\\users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|solutionrelative:berukurtkuza300kmnepoh\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|z:\\users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|solutionrelative:berukurtkuza300kmnepoh\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|z:\\users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|solutionrelative:berukurtkuza300kmnepoh\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|z:\\users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61528DEC-05BD-486A-8712-76F2E8EB0263}|berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh.csproj|solutionrelative:berukurtkuza300kmnepoh\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form2.cs",
+              "RelativeDocumentMoniker": "berukurtkuza300kmnepoh\\Form2.cs",
+              "ToolTip": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form2.cs",
+              "RelativeToolTip": "berukurtkuza300kmnepoh\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:24:54.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form1.cs",
+              "RelativeDocumentMoniker": "berukurtkuza300kmnepoh\\Form1.cs",
+              "ToolTip": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form1.cs",
+              "RelativeToolTip": "berukurtkuza300kmnepoh\\Form1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wBYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:35:39.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form1.cs",
+              "RelativeDocumentMoniker": "berukurtkuza300kmnepoh\\Form1.cs",
+              "ToolTip": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "berukurtkuza300kmnepoh\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:33:29.925Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form2.cs",
+              "RelativeDocumentMoniker": "berukurtkuza300kmnepoh\\Form2.cs",
+              "ToolTip": "Z:\\Users\\yasuo\\source\\repos\\berukurtkuza300kmnepoh\\berukurtkuza300kmnepoh\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "berukurtkuza300kmnepoh\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:24:31.342Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
