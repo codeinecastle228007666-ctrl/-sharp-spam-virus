@@ -16,3 +16,4 @@ Z:\Users\yasuo\source\repos\berukurtkuza300kmnepoh\berukurtkuza300kmnepoh\obj\De
 Z:\Users\yasuo\source\repos\berukurtkuza300kmnepoh\berukurtkuza300kmnepoh\obj\Debug\net8.0-windows\ref\berukurtkuza300kmnepoh.dll
 Z:\Users\yasuo\source\repos\berukurtkuza300kmnepoh\berukurtkuza300kmnepoh\obj\Debug\net8.0-windows\berukurtkuza300kmnepoh.Form1.resources
 Z:\Users\yasuo\source\repos\berukurtkuza300kmnepoh\berukurtkuza300kmnepoh\obj\Debug\net8.0-windows\berukurtkuza300kmnepoh.Form2.resources
+Z:\Users\yasuo\source\repos\berukurtkuza300kmnepoh\berukurtkuza300kmnepoh\obj\Debug\net8.0-windows\berukurtkuza300kmnepoh.sourcelink.json

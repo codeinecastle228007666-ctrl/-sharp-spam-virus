@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("berukurtkuza300kmnepoh")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca97772a78caa5412f19313115ed9e854ee5514b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf9ea64bd5bc0272e8788f8ea1b84c5b5161f7d3")]
 [assembly: System.Reflection.AssemblyProductAttribute("berukurtkuza300kmnepoh")]
 [assembly: System.Reflection.AssemblyTitleAttribute("berukurtkuza300kmnepoh")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
